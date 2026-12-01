@@ -1,0 +1,1 @@
+Coloque aqui as fotos reais do CASARIO (nomes conforme os atributos src do index.html).
